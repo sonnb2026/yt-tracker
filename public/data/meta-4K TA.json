@@ -1,12 +1,16 @@
 {
   "list": "4K TA",
-  "lastUpdated": "2026-12-01T11:36:25.872Z",
+  "lastUpdated": "2026-12-02T18:03:06.592Z",
   "channelCount": 3,
   "videoCount": 359,
-  "quotaUnitsUsed": 363,
+  "quotaUnitsUsed": 234,
   "apiKeysConfigured": 3,
   "allKeysExhausted": false,
   "errors": [
+    {
+      "channel": "https://www.youtube.com/@EpicExplorationsTVEN",
+      "error": "Channel not found for \"https://www.youtube.com/@EpicExplorationsTVEN\""
+    },
     {
       "channel": "https://www.youtube.com/@docviajesmundo/videos",
       "error": "playlistItems failed: playlistNotFound"
