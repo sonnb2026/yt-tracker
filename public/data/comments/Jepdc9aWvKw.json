@@ -3,14 +3,43 @@
   "disabled": false,
   "comments": [
     {
+      "id": "Ugw5yMRW-uY5F0RA-fN4AaABAg",
+      "author": "@chucksullivan-dd5tx",
+      "authorImage": "https://yt3.ggpht.com/ytc/AIdro_l54JuFkfz_MPuEzHjXdxfvxURY00Junn3arhXrUYET02NzrFzJeqJsa24OyzDDUvdakg=s48-c-k-c0x00ffffff-no-rj",
+      "text": "5",
+      "likeCount": 0,
+      "publishedAt": "2026-12-16T01:35:06Z",
+      "replyCount": 0,
+      "replies": []
+    },
+    {
+      "id": "UgxPFNUHsXbgU1plTCR4AaABAg",
+      "author": "@richardhorton4563",
+      "authorImage": "https://yt3.ggpht.com/ytc/AIdro_ncSD_U15yxKtQBZwzfvIMJYiPivR7_fZ0mHraVXPFHBl8=s48-c-k-c0x00ffffff-no-rj",
+      "text": "5",
+      "likeCount": 0,
+      "publishedAt": "2026-12-16T00:18:24Z",
+      "replyCount": 0,
+      "replies": []
+    },
+    {
       "id": "UgynH7T4xRCaNljOChV4AaABAg",
       "author": "@ayazyesafzay9264",
       "authorImage": "https://yt3.ggpht.com/ytc/AIdro_nATaj_XyZ449yTpyY9GNkkpedOEjet8B9ru95ikqwS3Mf-MXvcS1UlV0t6a5VEu6AwMQ=s48-c-k-c0x00ffffff-no-rj",
       "text": "WATCHING FROM AIRDRIE, CANADA",
-      "likeCount": 0,
+      "likeCount": 1,
       "publishedAt": "2026-12-15T14:41:42Z",
-      "replyCount": 0,
-      "replies": []
+      "replyCount": 1,
+      "replies": [
+        {
+          "id": "UgynH7T4xRCaNljOChV4AaABAg.AeRlymZCGQQAeTf4TYonXm",
+          "author": "@Globallife.documentary",
+          "authorImage": "https://yt3.ggpht.com/UT4yqZ2DrZ2fBIIQWOCcVrQYBje265v4HWuZn65ElT3j5IRtHyIw-Ezzb6kX6kLSxPFTaiT5EkE=s48-c-k-c0x00ffffff-no-rj",
+          "text": "A very sincere thank-you across the miles to Airdrie, Canada!",
+          "likeCount": 0,
+          "publishedAt": "2026-12-16T08:19:56Z"
+        }
+      ]
     },
     {
       "id": "UgwrsBmo7SYJktwZaeV4AaABAg",
@@ -27,10 +56,19 @@
       "author": "@kevynlacey",
       "authorImage": "https://yt3.ggpht.com/ytc/AIdro_mUD0ttsHIwEJcTLAofVFZCk_Rx9vS0wDEZJbkRMAKPFg=s48-c-k-c0x00ffffff-no-rj",
       "text": "I'm watching from the UK!",
-      "likeCount": 0,
+      "likeCount": 1,
       "publishedAt": "2026-12-15T12:46:37Z",
-      "replyCount": 0,
-      "replies": []
+      "replyCount": 1,
+      "replies": [
+        {
+          "id": "UgyW2ZV8ZS1v0YuFXud4AaABAg.AeRZnph0iE7AeTf2OrOL2b",
+          "author": "@Globallife.documentary",
+          "authorImage": "https://yt3.ggpht.com/UT4yqZ2DrZ2fBIIQWOCcVrQYBje265v4HWuZn65ElT3j5IRtHyIw-Ezzb6kX6kLSxPFTaiT5EkE=s48-c-k-c0x00ffffff-no-rj",
+          "text": "A very sincere thank-you across the miles to the UK!",
+          "likeCount": 0,
+          "publishedAt": "2026-12-16T08:19:39Z"
+        }
+      ]
     },
     {
       "id": "Ugw9f6le6eFvAWszgMh4AaABAg",
